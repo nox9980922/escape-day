@@ -1,0 +1,6 @@
+[submodule "escape-day-backend"]
+	path = escape-day-backend
+	url = ../escape-day-backend.git
+[submodule "escape-day-web"]
+	path = escape-day-web
+	url = ../escape-day-web.git
